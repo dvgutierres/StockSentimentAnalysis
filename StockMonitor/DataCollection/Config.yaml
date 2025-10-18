@@ -1,0 +1,16 @@
+# stock_project/collect_data/config.yaml
+database_path: "../Data/MarketData.db"
+
+tickers:
+  - AAPL      # Apple
+  - MSFT      # Microsoft
+  - AMZN      # Amazon
+  - GOOGL     # Alphabet (Google)
+  - NVDA      # Nvidia
+  - MMM       # 3M Company
+  - TSLA    # Tesla
+  - BTC-USD   # Bitcoin
+  
+sources:
+  market: "yahoo"        # Pode mudar depois para uma API mais robusta
+  news: "newsapi"        # Ou "gnews", "bing", etc.
